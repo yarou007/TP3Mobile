@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.recyclerviewapp-merged_res-32:/layout_list_cell.xml.flat",
+        "source": "com.example.recyclerviewapp-main-34:/layout/list_cell.xml"
+    },
+    {
+        "merged": "com.example.recyclerviewapp-merged_res-32:/layout_activity_main.xml.flat",
+        "source": "com.example.recyclerviewapp-main-34:/layout/activity_main.xml"
+    }
+]

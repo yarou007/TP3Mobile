@@ -1,0 +1,9 @@
+R_DEF: Internal format may change without notice
+local
+id description
+id list
+id name
+layout activity_main
+layout list_cell
+string app_name
+style Theme.RecyclerViewApp
